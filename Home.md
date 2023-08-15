@@ -1,17 +1,13 @@
 ## Objetivo
 
-This lab template system is a product of initial SEC504 development by John
-Strand and Mick Douglas, then continued refinement by Mick and Josh Wright. It
-aims to provide a simple mechanism for writing and maintaining lab exercises,
-with emphasis on an attractive product (print and electronic) for students.
-
+Disponibilizar aos colaboradores da Proshows um sistema onde será possível registrar interesse por almoço e tipo de carne, evitando assim desperdícios e divergência na lista que hoje é preenchida manuscritamente. 
 
 ## Descrição do problema
-| O problema de         | Description |
+| O problema de         | não haver um sistema de gerenciamento de almoço |
 | --------------------- | ----------- |
-| afeta                 | Title       |
-| cujo impacto é        | Text        |
-| uma boa solução seria | Text        |
+| afeta                 | o RH e a cantina |
+| cujo impacto é        | o trabalho de revisar e preencher manualmente a lista |
+| uma boa solução seria | um sistema web responsivo que gerencie os registros de almoço. |
 
 
 
