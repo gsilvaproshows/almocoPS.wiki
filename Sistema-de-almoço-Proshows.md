@@ -10,10 +10,11 @@ with emphasis on an attractive product (print and electronic) for students.
 Questions, comments, concerns? Contact josh@wr1ght.net
 
 ## Descrição do problema
-| Syntax      | Description |
-| ----------- | ----------- |
-| Header      | Title       |
-| Paragraph   | Text        |
+| O problema de         | Description |
+| --------------------- | ----------- |
+| afeta                 | Title       |
+| cujo impacto é        | Text        |
+| uma boa solução seria | Text        |
 
 
 
@@ -24,16 +25,17 @@ Use the examples in `content/en` to create your labs. Edit
 students and the workbook PDF. Run `./paginate.py` to add page numbers to the
 workbook. Run `./clean.sh` to remove all the temporary files, then commit.
 
-## Seeing the Product
+## Descrição do Produto
 
-Want to see what the product is before you read anything else? Screenshot
-below from the print workbook and the HTML _wiki_ content. See the sample
-PDF in `sample/Workbook-paginated.pdf`. See the sample HTML content in
-`sample/wiki/index.html`.
+| Para         | Consumidor final |
+| --------------------- | ----------- |
+| Que | DECLARAÇÃO DA NECESSIDADE E OPORTUNIDADE       |
+| O        | NOME DO PRODUTO        |
+| É um | CATEGORIA DO PRODUTO |
+| Que | DECLARAÇÃO DO BENEFÍCIO CHAVE; ISTO É, COMPARADO AOS OUTROS PRODUTOS, POR QUE SERIA MELHOR COMPRAR ESTE OU DESENVOLVER ESSA SOLUÇÃO?|
+| Ao contrário | CONCORRENTES NO MERCADO|
+| Nosso produto | DECLARAÇÃO DO QUE ELE SE DIFERENCIA DOS DEMAIS|
 
-![Sample PDF Workbook Page](sample/workbook-sample.png)
-
-![Sample Wiki Page](sample/wiki-sample.png)
 
 ## Dependencies Required
 
